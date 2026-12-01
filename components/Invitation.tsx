@@ -66,7 +66,7 @@ function Rsvp({ open }: { open: boolean }) {
       <label>Mobile number (optional)<input type="tel" value={mobile} onChange={(e) => setMobile(e.target.value)} maxLength={20} autoComplete="tel" /></label>
       <label>Message to the couple (optional)<textarea value={msg} onChange={(e) => setMsg(e.target.value)} maxLength={500} rows={3} /></label>
       {err && <p className="err" role="alert">{err}</p>}
-      <button className="btn" disabled={busy}>{busy ? "Sending…" : "Send RSVP"}</button>
+      <button className="btn" disabled={busy}>{busy ? "Sending…" : "Send"}</button>
     </form>);
 }
 
@@ -90,8 +90,8 @@ export default function Invitation({ s }: { s: Settings }) {
       </section>
       <section id="invitation" className="card"><Flourish />{s.invitation_message.split(/\n\s*\n/).map((p, i) => <p key={i} className="lead">{p}</p>)}</section>
       <section className="card families">
-        <div><p className="small">With the blessings of</p><p className="name">V M Muhammed<br />&amp;<br />Hazeena Muhammed</p><p className="small">parents of the groom</p></div>
-        <div><p className="small">With the blessings of</p><p className="name">Siyad P H<br />&amp;<br />Shainy Siyad</p><p className="small">parents of the bride</p></div>
+        <div><p className="small">With the blessings of</p><p className="name">V M Muhammed<br />&amp;<br />Hazeena Muhammed</p><p className="small"></p>parents of the bride</div>
+        <div><p className="small">With the blessings of</p><p className="name">Siyad P H<br />&amp;<br />Shainy Siyad</p><p className="small">parents of the groom</p></div>
       </section>
       <section className="card">
         <h2>Nikah</h2>
