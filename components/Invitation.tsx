@@ -80,7 +80,7 @@ export default function Invitation({ s }: { s: Settings }) {
       <audio ref={audio} src="/music.mp3" loop preload="none" onError={() => setNoAudio(true)} />
       {!noAudio && <button className="music" onClick={toggle} aria-pressed={playing}>{playing ? "Music on" : "Music off"}</button>}
       <section className="hero">
-        <h2 className="small">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</h2>
+        <h2 >بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</h2>
         <h1>{s.groom_name}<em>&amp;</em>{s.bride_name}</h1>
         <p className="lead">Joyfully invite you to celebrate their Nikah</p>
         <Flourish />
