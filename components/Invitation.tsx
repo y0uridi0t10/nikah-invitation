@@ -80,18 +80,19 @@ export default function Invitation({ s }: { s: Settings }) {
       <audio ref={audio} src="/music.mp3" loop preload="none" onError={() => setNoAudio(true)} />
       {!noAudio && <button className="music" onClick={toggle} aria-pressed={playing}>{playing ? "Music on" : "Music off"}</button>}
       <section className="hero">
-        <h2 >بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</h2>
+        <p className="lead">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</p>
         <h1>{s.groom_name}<em>&amp;</em>{s.bride_name}</h1>
-        <p className="lead">Joyfully invite you to celebrate their Nikah</p>
+        <p className="lead">Some blessings are too precious to celebrate alone. Join us as two hearts unite in the beautiful bond of Nikah.</p>
         <Flourish />
         <p className="date">{fmt(date, { day: "numeric", month: "long", year: "numeric" })}<br />{fmt(date, { hour: "numeric", minute: "2-digit", hour12: true })}</p>
-        {!s.date_confirmed && <p className="small">Date is provisional</p>}
+        {!s.date_confirmed && <p className="small"></p>}
         <a className="btn" href="#invitation">View invitation</a>
       </section>
       <section id="invitation" className="card"><Flourish />{s.invitation_message.split(/\n\s*\n/).map((p, i) => <p key={i} className="lead">{p}</p>)}</section>
       <section className="card families">
         <div><p className="small">With the blessings of</p><p className="name">V M Muhammed<br />&amp;<br />Hazeena Muhammed</p><p className="small">parents of the bride</p></div>
         <div><p className="small">With the blessings of</p><p className="name">Siyad P H<br />&amp;<br />Shainy Siyad</p><p className="small">parents of the groom</p></div>
+        
       </section>
       <section className="card">
         <h2>Nikah</h2>
